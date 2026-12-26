@@ -164,7 +164,7 @@
     <string name="usenet_phone_qr_instruction">Olvasd be ezt a QR-kódot egy azonos hálózaton lévő telefonnal a Usenet-források, a kiegészítő nevének és a találatcímkék szerkesztéséhez.</string>
     <string name="usenet_phone_saved_on_tv">Mentve telefonról: %1$s</string>
     <string name="usenet_phone_intro">Válassz egy forrást vagy rendezési profilt, majd a Mentéssel alkalmazd a módosításokat a tévén. A mentett jelszavak és API-kulcsok itt soha nem jelennek meg: hagyd üresen a mezőt, ha meg akarod tartani őket.</string>
-    <string name="usenet_phone_providers">SZOLGÁLTATÓK</string>
+    <string name="usenet_phone_providers">Szolgáltatók</string>
     <string name="usenet_phone_indexers">Indexelők</string>
     <string name="usenet_phone_formatter">Formázó</string>
     <string name="usenet_phone_choose_variable">Válassz változót</string>
