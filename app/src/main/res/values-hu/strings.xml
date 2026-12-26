@@ -31,7 +31,7 @@
     <string name="web_status_msg_addon_updated">A kiegészítő konfigurációja frissítve lett a TV-n.</string>
     <string name="web_status_msg_repo_updated">A tároló konfigurációja frissítve lett a TV-n.</string>
     <string name="web_status_changes_rejected">Változtatások elutasítva</string>
-    <string name="web_status_msg_changes_rejected">A változtatások el lettek utasítva a TV-n. A listád visszaállt.</string>
+    <string name="web_status_msg_changes_rejected">A változtatásokat a TV-n elutasították. A listád visszaállt az eredeti állapotra.</string>
     <string name="web_status_error">Valami hiba történt</string>
     <string name="web_error_failed_save">Sikertelen mentés. Ellenőrizd a kapcsolatot a TV-vel.</string>
     <string name="web_btn_dismiss">Elvetés</string>
@@ -65,8 +65,8 @@
     <string name="web_import_tab_url">URL</string>
     <string name="web_import_paste_placeholder">Ide illeszd be a gyűjtemények JSON-adatait...</string>
     <string name="web_import_file_select">Koppints egy .json fájl kiválasztásához</string>
-    <string name="web_order_send_to_top">Küldés legfelülre</string>
-    <string name="web_order_send_to_bottom">Küldés legalulra</string>
+    <string name="web_order_send_to_top">Mozgatás legfelülre</string>
+    <string name="web_order_send_to_bottom">Mozgatás legalulra</string>
     <string name="web_title_show">Megjelenítés</string>
     <string name="web_title_hide">Elrejtés</string>
     <string name="web_issue_singular">probléma</string>
@@ -160,8 +160,8 @@
     <string name="cw_airs_today">Ma kerül adásba</string>
     <string name="cw_airs_tomorrow">Holnap kerül adásba</string>
     <plurals name="cw_airs_in_days">
-        <item quantity="one">Adásba kerül %d nap múlva</item>
-        <item quantity="other">Adásba kerül %d nap múlva</item>
+        <item quantity="one">%d nap múlva kerül adásba</item>
+        <item quantity="other">%d nap múlva kerül adásba</item>
     </plurals>
     <string name="cw_airs_date_short">%1$s</string>
     <string name="cw_airs_today_short">Ma</string>
@@ -178,7 +178,7 @@
 
     <string name="catalog_from_addon">forrás: %1$s</string>
     <string name="action_see_all">Összes megtekintése</string>
-    <string name="action_load_more">Több betöltése</string>
+    <string name="action_load_more">Továbbiak betöltése</string>
 
     <string name="hero_creator">Alkotó: %1$s</string>
     <string name="hero_director">Rendező: %1$s</string>
@@ -376,7 +376,7 @@
     <string name="custom_theme_remote_hint">← → Szín módosítása   ·   ↑ ↓ Mozgás   ·   Hosszan nyomva gyorsabb</string>
     <string name="custom_theme_preview">ELŐNÉZET</string>
     <string name="custom_theme_preview_ring">Kijelölt elem</string>
-    <string name="appearance_amoled_mode">AMOLED mód</string>
+    <string name="appearance_amoled_mode">AMOLED-mód</string>
     <string name="appearance_amoled_mode_subtitle">Teljesen fekete háttér használata az alkalmazásban</string>
     <string name="appearance_amoled_surfaces_mode">Teljesen fekete felületek</string>
     <string name="appearance_amoled_surfaces_mode_subtitle">A kártyák, panelek és konténerek is legyenek teljesen feketék</string>
@@ -520,15 +520,15 @@
     <string name="settings_tracking_rewatch_title">Újranézések követése</string>
     <string name="settings_tracking_rewatch_subtitle">A több mint 2 napja befejezett címek ismételt megtekintéseit külön Simkl-újranézésként naplózza, a folyamatban lévőket pedig a Nézés folytatása sorban követi.</string>
     <string name="settings_tracking_rewatch_dialog_title">Újranézések követése</string>
-    <string name="settings_tracking_rewatch_dialog_subtitle">Az újranézésekhez Simkl PRO vagy VIP előfizetés kell, és csak a már befejezett címekhez jönnek létre.</string>
+    <string name="settings_tracking_rewatch_dialog_subtitle">Az újranézésekhez Simkl PRO- vagy VIP-előfizetés kell, és csak a már befejezett címekhez jönnek létre.</string>
     <string name="settings_tracking_rewatch_off">Ki</string>
     <string name="settings_tracking_rewatch_off_subtitle">Nem naplózza az ismételt megtekintéseket a Simklben, és nem jeleníti meg az aktív újranézéseket a Nézés folytatása sorban.</string>
     <string name="settings_tracking_rewatch_semi">Félautomatikus</string>
     <string name="settings_tracking_rewatch_semi_subtitle">Az újranézés indítása előtt egyszer rákérdez. Utána a hátralévő epizódokat automatikusan naplózza.</string>
     <string name="settings_tracking_rewatch_automatic">Automatikus</string>
     <string name="settings_tracking_rewatch_automatic_subtitle">Ha egy befejezett címet újra lejátszol, automatikusan elindítja az újranézést, és naplózza az ismételt megtekintéseket.</string>
-    <string name="settings_tracking_rewatch_pro_title">Az újranézések követéséhez Simkl PRO vagy VIP előfizetés kell.</string>
-    <string name="settings_tracking_rewatch_pro_description">A Simkl csak PRO vagy VIP fiókoknál rögzíti az újranézéseket. A Simkl-fiókodon már meglévő újranézések akkor is megmaradnak, ha előfizetést váltasz.</string>
+    <string name="settings_tracking_rewatch_pro_title">Az újranézések követéséhez Simkl PRO- vagy VIP-előfizetés kell.</string>
+    <string name="settings_tracking_rewatch_pro_description">A Simkl csak PRO- vagy VIP-fiókoknál rögzíti az újranézéseket. A Simkl-fiókodon már meglévő újranézések akkor is megmaradnak, ha előfizetést váltasz.</string>
     <string name="settings_tracking_rewatch_pro_upgrade">Előfizetés</string>
     <string name="settings_tracking_rewatch_pro_not_now">Most nem</string>
     <string name="rewatch_prompt_title">Ezt a címet már végignézted.</string>
@@ -554,7 +554,7 @@
     <string name="experience_mode_advanced">Haladó</string>
     <string name="experience_mode_choose_title">Válassz használati módot</string>
     <string name="experience_mode_choose_subtitle">Kezdd egyszerűen, vagy oldj fel minden testreszabást. Bármikor válthatsz.</string>
-    <string name="experience_mode_essential_card_subtitle">Fókuszált beállítás, kiegészítők, lejátszási alapok, Trakt és fiókbeállítások.</string>
+    <string name="experience_mode_essential_card_subtitle">Lényegre törő beállítások, kiegészítők, lejátszási alapok, Trakt és fiókbeállítások.</string>
     <string name="experience_mode_advanced_card_subtitle">Teljes beállítások, elrendezésvezérlők, katalógussorrend, gyűjtemények, bővítmények és diagnosztika.</string>
     <string name="experience_mode_group_title">Használati mód</string>
     <string name="essential_addon_continue_for_now">Folytatás egyelőre</string>
@@ -584,10 +584,10 @@
     <string name="account_error_sync_code_not_found">A szinkronizációs kód nem található.</string>
     <string name="account_error_device_already_linked">Az eszköz már össze van kapcsolva.</string>
     <string name="account_error_generic_retry">Valami hiba történt. Kérlek, próbáld újra.</string>
-    <string name="account_error_invalid_credentials">Helytelen e-mail cím vagy jelszó.</string>
-    <string name="account_error_email_not_confirmed">Kérlek, először erősítsd meg az e-mail címed.</string>
-    <string name="account_error_email_already_registered">Már létezik fiók ezzel az e-mail címmel.</string>
-    <string name="account_error_invalid_email">Kérlek, adj meg egy érvényes e-mail címet.</string>
+    <string name="account_error_invalid_credentials">Helytelen e-mail-cím vagy jelszó.</string>
+    <string name="account_error_email_not_confirmed">Kérlek, először erősítsd meg az e-mail-címed.</string>
+    <string name="account_error_email_already_registered">Már létezik fiók ezzel az e-mail-címmel.</string>
+    <string name="account_error_invalid_email">Kérlek, adj meg egy érvényes e-mail-címet.</string>
     <string name="account_error_password_too_short">A jelszó túl rövid.</string>
     <string name="account_error_password_too_weak">A jelszó túl gyenge.</string>
     <string name="account_error_signup_disabled">A regisztráció jelenleg le van tiltva.</string>
@@ -794,7 +794,7 @@
     <string name="playback_pause_overlay">Részletek szüneteltetéskor</string>
     <string name="playback_pause_overlay_sub">Részletek megjelenítése 5 másodperc szüneteltetés után.</string>
     <string name="playback_show_clock_sub">Aktuális idő és befejezési idő megjelenítése a vezérlőkkel együtt.</string>
-    <string name="playback_osd_clock">OSD óra</string>
+    <string name="playback_osd_clock">OSD-óra</string>
     <string name="playback_skip_intro">Intró átugrása</string>
     <string name="playback_skip_intro_sub">Az introdb.app használata az intrók és összefoglalók felismeréséhez.</string>
     <string name="playback_parental_guide">Tartalmi figyelmeztetések</string>
@@ -859,7 +859,7 @@
     <string name="playback_player_auto">Automatikus (A tartalomhoz legjobb)</string>
     <string name="playback_player_auto_desc">ExoPlayer filmekhez és sorozatokhoz · MPV animékhez</string>
     <string name="playback_engine_exoplayer_desc">Legjobb kompatibilitás a jelenlegi Nuvio-funkciókkal.</string>
-    <string name="playback_engine_mvplayer_desc">Libmpv-t használ a Nuvio OSD vezérlőivel. Kísérleti funkció.</string>
+    <string name="playback_engine_mvplayer_desc">Libmpv-t használ a Nuvio OSD-vezérlőivel. Kísérleti funkció.</string>
 
     <string name="video_section">Videó</string>
     <string name="playback_true_black_letterbox">Valódi fekete sávok</string>
@@ -906,14 +906,14 @@
     <string name="audio_enable_downmix_subtitle">Az FFmpeg lekeverési útját használja. Szükséges hozzá az Alkalmazásdekóderek előnyben részesítése (FFmpeg) beállítás. Ha ki van kapcsolva, a hang a korábbi Android-/eszközútvonalat követi.</string>
     <string name="audio_tunneled">Közvetlen hardveres lejátszás (Tunneled)</string>
     <string name="audio_tunneled_sub">Hardverszintű hang- és videószinkronizáció. Javíthatja a lejátszást egyes Android TV-eszközökön.</string>
-    <string name="audio_force_optical_passthrough">AC-3 átkódolás kényszerítése (optikai/SPDIF)</string>
+    <string name="audio_force_optical_passthrough">AC-3-átkódolás kényszerítése (optikai/SPDIF)</string>
     <string name="audio_force_optical_passthrough_sub">Valós időben Dolby Digital 5.1-re átkódolja a többcsatornás formátumokat (TrueHD, DTS, AAC stb.) optikai/SPDIF kapcsolatokhoz.</string>
     <!-- DV7 Handling Mode -->
     <string name="dv7_handling_title">Dolby Vision kezelése</string>
-    <string name="dv7_handling_dialog_subtitle">Válaszd ki, hogyan legyenek feldolgozva a DV streamek lejátszáskor.</string>
+    <string name="dv7_handling_dialog_subtitle">Válaszd ki, hogyan legyenek feldolgozva a DV-streamek lejátszáskor.</string>
     <string name="dv7_mode_auto">Automatikus (ajánlott)</string>
-    <string name="dv7_mode_auto_desc">Észleli a kijelződet és kiválasztja a legjobb módot. Ha lejátszási problémák lépnek fel, próbáld ki a HDR10 alapréteget.</string>
-    <string name="dv7_mode_hdr10_base_layer">HDR10 alapréteg</string>
+    <string name="dv7_mode_auto_desc">Észleli a kijelződet és kiválasztja a legjobb módot. Ha lejátszási problémák lépnek fel, próbáld ki a HDR10-alapréteget.</string>
+    <string name="dv7_mode_hdr10_base_layer">HDR10-alapréteg</string>
     <string name="dv7_mode_hdr10_base_layer_desc">Figyelmen kívül hagyja a Dolby Vision kiegészítő adatait. Segíthet azokon az eszközökön, amelyek támogatják a HDR-t, de a DV Profile 7-tel nehezen boldogulnak.</string>
     <string name="dv7_mode_dv81_libdovi">Konvertálás DV8.1-re</string>
     <string name="dv7_mode_dv81_libdovi_desc">Konvertálja a DV7-et egyrétegű DV8.1-re. Dolby Vision kijelzőt igényel.</string>
@@ -927,7 +927,7 @@
     <string name="audio_zero_dovi_l5_sub">Lejátszás közben nullázza a Dolby Vision L5 aktív képterület-eltolásait. Megszünteti a sötétebb vagy áttetsző sávokat a kép szélein a hibás L5-metaadatokat tartalmazó fájloknál.</string>
     <string name="audio_strip_hdr10plus_title">HDR10+ metaadatok eltávolítása</string>
     <string name="audio_strip_hdr10plus_sub">Eltávolítja a HDR10+ dinamikus metaadatokat a streamekből. Ha a Konvertálás DV8.1-re is be van kapcsolva, az eltávolítás a konvertálás után fut.</string>
-    <string name="audio_dv7_preserve_mapping_title">DV leképezés megőrzése (DV7-ről DV8.1-re)</string>
+    <string name="audio_dv7_preserve_mapping_title">DV-leképezés megőrzése (DV7-ről DV8.1-re)</string>
     <string name="audio_dv7_preserve_mapping_sub">Megőrzi az alkotó által szándékolt eredeti tónusleképezést, képkockánként egy kicsit több feldolgozás árán.</string>
     <string name="dv7_libdovi_mode_caption" translatable="false">Conversion mode (auto-selected, do not change unless instructed). Pick one to force it; None uses auto. Active only when DV7 Handling is Convert to DV8.1.</string>
     <string name="dv7_libdovi_mode_row_title" translatable="false">Conversion mode</string>
@@ -987,7 +987,7 @@
     <string name="sub_outline_width">Körvonal vastagsága</string>
     <string name="sub_hdr_style">Külön stílus HDR-hez / Dolby Visionhöz</string>
     <string name="sub_hdr_style_sub">Eltérő szövegszín és alacsonyabb fényerő használata a HDR- és Dolby Vision-videók feliratainál</string>
-    <string name="sub_hdr_text_color">HDR szövegszíne</string>
+    <string name="sub_hdr_text_color">HDR-felirat színe</string>
     <string name="sub_hdr_brightness">HDR-felirat fényereje</string>
     <string name="sub_hdr_dim_player_controls">Lejátszóvezérlők fényerejének csökkentése HDR esetén</string>
     <string name="sub_hdr_dim_player_controls_sub">A HDR-fényerő alkalmazása a HDR- és Dolby Vision-videók felett megjelenő lejátszóvezérlőkre és menükre</string>
@@ -1063,9 +1063,9 @@
     <string name="autoplay_threshold_min">Perccel a vége előtt</string>
     <string name="autoplay_threshold_mode">Következő epizód: küszöbérték típusa</string>
     <string name="autoplay_threshold_pct_title">Küszöbérték (%)</string>
-    <string name="autoplay_threshold_pct_sub">Tartalék megoldás, ha nincs outró időbélyeg.</string>
+    <string name="autoplay_threshold_pct_sub">Tartalék megoldás, ha nincs outró-időbélyeg.</string>
     <string name="autoplay_threshold_min_title">Küszöbérték (perc)</string>
-    <string name="autoplay_threshold_min_sub">Tartalék megoldás, ha nincs outró időbélyeg.</string>
+    <string name="autoplay_threshold_min_sub">Tartalék megoldás, ha nincs outró-időbélyeg.</string>
     <string name="autoplay_scope_all">Minden forrás</string>
     <string name="autoplay_scope_addons">Csak telepített kiegészítők</string>
     <string name="autoplay_scope_plugins">Csak engedélyezett bővítmények</string>
@@ -1087,8 +1087,8 @@
     <string name="autoplay_scope_all_desc">Az automatikus lejátszás a telepített kiegészítőket és az engedélyezett bővítményeket is használhatja.</string>
     <string name="autoplay_scope_addons_desc">Az automatikus lejátszás csak a telepített kiegészítőkből származó streameket veszi figyelembe.</string>
     <string name="autoplay_scope_plugins_desc">Az automatikus lejátszás csak az engedélyezett bővítményekből származó streameket veszi figyelembe.</string>
-    <string name="autoplay_threshold_pct_desc">Megjelenítés a lejátszási százalék alapján, ha nincs outró jelző.</string>
-    <string name="autoplay_threshold_min_desc">Megjelenítés ennyi perccel az epizód vége előtt, ha nincs outró jelző.</string>
+    <string name="autoplay_threshold_pct_desc">Megjelenítés a lejátszási százalék alapján, ha nincs outró-jelző.</string>
+    <string name="autoplay_threshold_min_desc">Megjelenítés ennyi perccel az epizód vége előtt, ha nincs outró-jelző.</string>
     <string name="autoplay_regex_matches">A stream nevére, címére, leírására, kiegészítőjére vagy URL-jére illeszkedik. Például: 4K|2160p|Remux</string>
     <string name="autoplay_regex_presets">Előbeállítások</string>
     <string name="autoplay_invalid_regex">Érvénytelen regex-minta</string>
@@ -1275,7 +1275,7 @@
     <string name="settings_card_depth_surface_trailers">Előzetesek</string>
     <string name="layout_open">Nyitott</string>
     <string name="layout_closed">Zárt</string>
-    <string name="layout_trailer_location">Modern előzetes lejátszási helye</string>
+    <string name="layout_trailer_location">Előzetes lejátszási helye Modern nézetben</string>
     <string name="layout_trailer_location_sub">Válaszd ki, hol induljon az előzetes Modern nézetben.</string>
     <string name="layout_trailer_expanded_card">Kiterjesztett kártya</string>
     <string name="layout_trailer_hero_media">Kiemelt média</string>
@@ -1486,9 +1486,9 @@
     <string name="debrid_stream_feature_any">Bármelyik</string>
     <string name="debrid_stream_feature_exclude">Elrejtés</string>
     <string name="debrid_stream_feature_only">Csak</string>
-    <string name="debrid_stream_codec_title">Kódek</string>
-    <string name="debrid_stream_codec_subtitle">Források szűrése videókódek szerint.</string>
-    <string name="debrid_stream_codec_any">Bármilyen kódek</string>
+    <string name="debrid_stream_codec_title">Kodek</string>
+    <string name="debrid_stream_codec_subtitle">Források szűrése videókodek szerint.</string>
+    <string name="debrid_stream_codec_any">Bármilyen kodek</string>
     <string name="debrid_stream_codec_h264">H.264 / AVC</string>
     <string name="debrid_stream_codec_hevc">HEVC / H.265</string>
     <string name="debrid_stream_codec_av1">AV1</string>
@@ -1515,9 +1515,9 @@
     <string name="debrid_stream_channels_preferred">Preferált csatornakiosztások</string>
     <string name="debrid_stream_channels_required">Kötelező csatornakiosztások</string>
     <string name="debrid_stream_channels_excluded">Kizárt csatornakiosztások</string>
-    <string name="debrid_stream_encodes_preferred">Preferált kódekek</string>
-    <string name="debrid_stream_encodes_required">Kötelező kódekek</string>
-    <string name="debrid_stream_encodes_excluded">Kizárt kódekek</string>
+    <string name="debrid_stream_encodes_preferred">Preferált kodekek</string>
+    <string name="debrid_stream_encodes_required">Kötelező kodekek</string>
+    <string name="debrid_stream_encodes_excluded">Kizárt kodekek</string>
     <string name="debrid_stream_languages_preferred">Preferált nyelvek</string>
     <string name="debrid_stream_languages_required">Kötelező nyelvek</string>
     <string name="debrid_stream_languages_excluded">Kizárt nyelvek</string>
@@ -1556,7 +1556,7 @@
     <string name="settings_fusion_badges_summary">%1$d/%2$d URL, %3$d aktív Fusion-jelvény</string>
     <string name="settings_fusion_badges_empty">Nincsenek importálva Fusion-jelvény-URL-ek.</string>
     <string name="settings_fusion_badge_url_label">Fusion-jelvény JSON-URL</string>
-    <string name="settings_fusion_badge_urls_imported">%1$d/%2$d Fusion URL importálva</string>
+    <string name="settings_fusion_badge_urls_imported">%1$d/%2$d Fusion-URL importálva</string>
     <string name="settings_fusion_badge_url_active">Aktív</string>
     <string name="settings_fusion_badge_url_inactive">Inaktív</string>
     <string name="settings_fusion_badge_url_status_summary">%1$s, %2$d engedélyezett jelvény, %3$d csoport</string>
@@ -1656,7 +1656,7 @@
     <string name="trakt_setting_off">Ki</string>
     <string name="trakt_watch_progress_trakt_selected">Megtekintési előrehaladás forrása: Trakt</string>
     <string name="trakt_watch_progress_nuvio_selected">Megtekintési előrehaladás forrása: Nuvio Sync</string>
-    <string name="trakt_continue_watching_window">Nézés folytatása időablak</string>
+    <string name="trakt_continue_watching_window">A Nézés folytatása időablaka</string>
     <string name="trakt_continue_watching_subtitle">A Nézés folytatása sorhoz figyelembe vett Trakt-előzmények</string>
     <string name="trakt_unaired_next_up">Még adásba nem került epizódok</string>
     <string name="trakt_unaired_next_up_subtitle">Közelgő epizódok megjelenítése az adásba kerülésük előtt</string>
@@ -1688,7 +1688,7 @@
     <string name="trakt_login">Bejelentkezés</string>
     <string name="trakt_retry">Újra</string>
     <string name="trakt_back">Vissza</string>
-    <string name="trakt_cw_window_title">Nézés folytatása időablak</string>
+    <string name="trakt_cw_window_title">A Nézés folytatása időablaka</string>
     <string name="trakt_cw_window_subtitle">Válaszd ki, mennyi Trakt-aktivitás jelenjen meg a Nézés folytatása sorban.</string>
     <string name="trakt_unaired_dialog_title">Még adásba nem került epizódok</string>
     <string name="trakt_unaired_dialog_subtitle">Válaszd ki, hogy a Nézés folytatása sor tartalmazza-e a még adásba nem került epizódokat.</string>
@@ -1761,7 +1761,7 @@
     <string name="profile_addons">kiegészítők</string>
     <string name="profile_plugins">bővítmények</string>
     <string name="profile_choose_avatar">Avatar választása</string>
-    <string name="profile_custom_avatar_web_panel_note">Az egyedi avatar URL-ek a Nuvio webes felületén konfigurálhatók.</string>
+    <string name="profile_custom_avatar_web_panel_note">Az egyéni avatar-URL-ek a Nuvio webes felületén konfigurálhatók.</string>
     <string name="profile_editor_tab_avatar">Avatar</string>
     <string name="profile_editor_tab_background">Háttér</string>
     <string name="profile_choose_background">Profilháttér kiválasztása</string>
@@ -1802,13 +1802,13 @@
     <string name="profile_copy_settings_created_success">A profil létrejött. A beállítások forrása: %1$s.</string>
     <string name="profile_copy_settings_created_error">A profil létrejött, de a beállításokat nem sikerült átmásolni. A profil beállításainál újra megpróbálhatod.</string>
     <string name="profile_create_error">Nem sikerült létrehozni a profilt. Próbáld újra.</string>
-    <string name="profile_pin_title">Profil PIN-zár</string>
+    <string name="profile_pin_title">Profil PIN-zára</string>
     <string name="profile_pin_enabled_subtitle">Ez a profil 4 jegyű PIN-kódot igényel a váltáshoz.</string>
     <string name="profile_pin_disabled_subtitle">Állíts be egy 4 jegyű PIN-kódot a profil zárolásához.</string>
     <string name="profile_pin_set">PIN beállítása</string>
     <string name="profile_pin_change">PIN módosítása</string>
     <string name="profile_pin_remove">PIN eltávolítása</string>
-    <string name="profile_pin_set_title">Profil PIN beállítása</string>
+    <string name="profile_pin_set_title">Profil PIN-kódjának beállítása</string>
     <string name="profile_pin_set_subtitle">Adj meg egy 4 jegyű PIN-kódot, majd erősítsd meg.</string>
     <string name="profile_pin_enter">4 jegyű PIN megadása</string>
     <string name="profile_pin_confirm">4 jegyű PIN megerősítése</string>
@@ -1874,7 +1874,7 @@
     <string name="addon_manage_from_phone_subtitle">Olvasd be a QR-kódot a kiegészítők, katalógusok és gyűjtemények telefonos kezeléséhez</string>
     <string name="addon_manage_addons_only_from_phone_subtitle">Olvasd be a QR-kódot kiegészítők telepítéséhez vagy eltávolításához a telefonodról</string>
     <string name="addon_manage_collections_from_phone_subtitle">Olvasd be a QR-kódot a gyűjtemények telefonos kezeléséhez</string>
-    <string name="addon_reorder_title">Kezdőlap katalógusainak sorrendje</string>
+    <string name="addon_reorder_title">A kezdőlap katalógusainak sorrendje</string>
     <string name="addon_reorder_subtitle">A katalógus- és gyűjteménysorok sorrendje a kezdőlapon (Klasszikus + Modern + Rács)</string>
     <string name="addon_qr_scan_instruction">Olvasd be a telefonoddal a kiegészítők, katalógusok és gyűjtemények kezeléséhez</string>
     <string name="addon_qr_addons_only_scan_instruction">Olvasd be a telefonoddal kiegészítők telepítéséhez vagy eltávolításához</string>
@@ -2041,7 +2041,7 @@
     <string name="stream_info_section_subtitle">FELIRAT</string>
     <string name="stream_info_filename">Fájlnév</string>
     <string name="stream_info_size">Méret</string>
-    <string name="stream_info_codec">Kódek</string>
+    <string name="stream_info_codec">Kodek</string>
     <string name="stream_info_dolby_vision">Dolby Vision</string>
     <string name="stream_info_resolution">Felbontás</string>
     <string name="stream_info_frame_rate">Képkockasebesség (FPS)</string>
@@ -2340,7 +2340,7 @@
     <string name="cloud_library_empty_title">Még nincs itt semmi</string>
     <string name="cloud_library_file_picker_title">Válassz ki egy fájlt a lejátszáshoz</string>
     <string name="cloud_library_load_failed">Nem sikerült betölteni a(z) %1$s felhőkönyvtárat</string>
-    <string name="cloud_library_no_files_message">Ez az elem nem tartalmaz lejátszható videofájlt.</string>
+    <string name="cloud_library_no_files_message">Ez az elem nem tartalmaz lejátszható videófájlt.</string>
     <string name="cloud_library_no_files_title">Nincsenek lejátszható fájlok</string>
     <string name="cloud_library_no_playable_files">Nincsenek lejátszható fájlok</string>
     <string name="cloud_library_one_playable_file">1 lejátszható fájl</string>
@@ -2363,16 +2363,16 @@
 
     <!-- Cloud library repository errors -->
     <string name="cloud_library_error_provider_unavailable">A felhőkönyvtár nem érhető el a(z) %1$s szolgáltatóhoz.</string>
-    <string name="cloud_library_error_disabled">A Felhőkönyvtár le van tiltva.</string>
+    <string name="cloud_library_error_disabled">A Felhőkönyvtár ki van kapcsolva.</string>
 
     <!-- AccountSettingsContent -->
     <string name="account_loading">Betöltés...</string>
     <string name="account_sync_description">Könyvtár, megtekintési előrehaladás, kiegészítők és bővítmények szinkronizálása az eszközök között.</string>
     <string name="account_sync_restart_note">A szinkronizálás nem valós idejű az aktív eszközök között. Indítsd újra ezt az eszközt bejelentkezés után, vagy ha máshol végzett módosításokat szeretnél érvényesíteni.</string>
     <string name="account_signin_qr_title">Bejelentkezés QR-kóddal</string>
-    <string name="account_signin_qr_subtitle">Olvasd be a QR-kódot, és fejezd be a bejelentkezést e-mailben a telefonodon</string>
+    <string name="account_signin_qr_subtitle">Olvasd be a QR-kódot, és jelentkezz be az e-mail-címeddel a telefonodon</string>
     <string name="account_signin_email_title">Bejelentkezés</string>
-    <string name="account_signin_email_subtitle">Add meg a saját üzemeltetésű szerveren lévő fiókod e-mail címét és jelszavát</string>
+    <string name="account_signin_email_subtitle">Add meg a saját üzemeltetésű szerveren lévő fiókod e-mail-címét és jelszavát</string>
     <string name="account_signed_in_label">Bejelentkezve</string>
     <string name="account_total_label">Összesen</string>
     <string name="account_loading_sync">Szinkronizálási adatok betöltése...</string>
@@ -2381,7 +2381,7 @@
     <string name="account_sign_out_confirm_subtitle">Újra be kell majd jelentkezned, hogy a könyvtár, a megtekintési előrehaladás, a kiegészítők és a bővítmények szinkronizálódjanak ezen az eszközön.</string>
     <string name="account_error_signin_required">Előbb jelentkezz be egy fiókkal.</string>
     <string name="account_signin_create_title">Bejelentkezés / Fiók létrehozása</string>
-    <string name="account_signin_create_desc">Használd az e-mail címed és jelszavad a bejelentkezéshez vagy új fiók létrehozásához.</string>
+    <string name="account_signin_create_desc">Használd az e-mail-címed és jelszavad a bejelentkezéshez vagy új fiók létrehozásához.</string>
     <string name="account_generate_sync_desc">Hozz létre egy kódot ezen az eszközön, hogy más eszközök csatlakozhassanak hozzá.</string>
     <string name="account_enter_sync_desc">Kapcsold össze ezt az eszközt egy másikkal szinkronizációs kód segítségével.</string>
     <string name="account_signed_in_as">Bejelentkezve mint</string>
@@ -2392,8 +2392,8 @@
     <string name="auth_signin_tv_disabled">Az e-mail és jelszó megadása TV-n le van tiltva. Folytasd a bejelentkezést QR-kóddal.</string>
     <string name="auth_signin_qr_btn">Folytatás QR-kóddal</string>
     <string name="auth_email_hint">Jelentkezz be közvetlenül a saját üzemeltetésű szervereden lévő fiókkal.</string>
-    <string name="auth_email_instruction">A folytatáshoz add meg az e-mail címed és a jelszavad.</string>
-    <string name="auth_email_placeholder">E-mail cím</string>
+    <string name="auth_email_instruction">A folytatáshoz add meg az e-mail-címed és a jelszavad.</string>
+    <string name="auth_email_placeholder">E-mail-cím</string>
     <string name="auth_password_placeholder">Jelszó</string>
     <string name="auth_email_sign_in">Bejelentkezés</string>
     <string name="auth_email_signing_in">Bejelentkezés...</string>
@@ -2411,7 +2411,7 @@
     <string name="custom_server_verified_label">Felderített backend</string>
     <string name="custom_server_key_label">Klienskonfiguráció</string>
     <string name="custom_server_key_discovered">Nyilvános kulcs automatikusan felderítve</string>
-    <string name="custom_server_warning_title">Csak olyan szerverhez csatlakozz, amiben megbízol</string>
+    <string name="custom_server_warning_title">Csak olyan szerverhez csatlakozz, amelyben megbízol</string>
     <string name="custom_server_warning_public">Ez a szerver nyilvános gépnevet (hostname) használ. Az alkalmazás nem tudja ellenőrizni a tulajdonosát vagy üzemeltetőjét.</string>
     <string name="custom_server_warning_http">Ez a szerver privát hálózaton van, de a HTTP-forgalom nem titkosított. A hálózaton lévő többi eszköz láthatja az adatokat.</string>
     <string name="custom_server_warning_public_http">Ez a szerver nyilvános gépnevet és nem titkosított HTTP-t használ. A hitelesítési adatok és a szinkronizált adatok kiszivároghatnak átvitel közben.</string>
@@ -2514,7 +2514,7 @@
     <string name="plugin_and_more">... és még %1$d</string>
     <string name="plugin_providers_count">%1$d szolgáltató</string>
     <string name="plugin_enabled">Engedélyezve</string>
-    <string name="plugin_disabled">Letiltva</string>
+    <string name="plugin_disabled">Kikapcsolva</string>
     <string name="plugin_no_repos">Nincsenek hozzáadott tárolók.\nAdj hozzá egyet a kezdéshez.</string>
     <string name="plugin_error_invalid_url">Kérlek, adj meg egy érvényes URL-t</string>
     <string name="plugin_error_add_repo">Nem sikerült hozzáadni a tárolót: %1$s</string>
@@ -3127,8 +3127,8 @@
     <string name="player_error_decoder">Dekóderhiba</string>
     <string name="player_error_unsupported_format">Ez a stream olyan formátumot használ, amelyet az eszközöd esetleg nem támogat. Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="player_error_initialize_failed">A lejátszó inicializálása sikertelen</string>
-    <string name="player_error_mpv_surface_failed">A libmpv felület inicializálása sikertelen</string>
-    <string name="player_error_mpv_playback_failed">A libmpv lejátszás inicializálása sikertelen</string>
+    <string name="player_error_mpv_surface_failed">A libmpv-felület inicializálása sikertelen</string>
+    <string name="player_error_mpv_playback_failed">A libmpv-lejátszás inicializálása sikertelen</string>
     <string name="player_error_torrent">Torrenthiba: %1$s</string>
     <string name="player_error_playback_fallback">Lejátszási hiba</string>
     <!-- Subtitle timing recovery -->
@@ -3230,7 +3230,7 @@
     <string name="tracking_removal_impact_history">megtekintési előzményeket</string>
     <string name="tracking_removal_impact_rating">értékelést</string>
     <string name="tracking_removal_impact_history_rating">megtekintési előzményeket és értékelést</string>
-    <string name="action_remove_anyway">Eltávolítás mégis</string>
+    <string name="action_remove_anyway">Eltávolítás mindenképp</string>
     <string name="cd_simkl_qr">Simkl aktivációs QR-kódja</string>
     <string name="cd_simkl_logo">Simkl-logó</string>
     <string name="trakt_error_mark_watched_failed">A megtekintettként való megjelölés a Trakton sikertelen (%1$d)</string>
@@ -3360,12 +3360,12 @@
     <string name="debrid_picker_required_audio_channels_subtitle">Csak a kiválasztott csatornakiosztásokat jeleníti meg.</string>
     <string name="debrid_picker_excluded_audio_channels_title">Kizárt csatornakiosztások</string>
     <string name="debrid_picker_excluded_audio_channels_subtitle">Elrejti a kiválasztott csatornakiosztásokat.</string>
-    <string name="debrid_picker_preferred_encodes_title">Preferált kódekek</string>
-    <string name="debrid_picker_preferred_encodes_subtitle">Előre sorolja az AV1, HEVC, AVC és hasonló kódekeket.</string>
-    <string name="debrid_picker_required_encodes_title">Kötelező kódekek</string>
-    <string name="debrid_picker_required_encodes_subtitle">Megköveteli az AV1, HEVC, AVC és hasonló kódekeket.</string>
-    <string name="debrid_picker_excluded_encodes_title">Kizárt kódekek</string>
-    <string name="debrid_picker_excluded_encodes_subtitle">Elrejti a kiválasztott kódekeket.</string>
+    <string name="debrid_picker_preferred_encodes_title">Preferált kodekek</string>
+    <string name="debrid_picker_preferred_encodes_subtitle">Előre sorolja az AV1, HEVC, AVC és hasonló kodekeket.</string>
+    <string name="debrid_picker_required_encodes_title">Kötelező kodekek</string>
+    <string name="debrid_picker_required_encodes_subtitle">Megköveteli az AV1, HEVC, AVC és hasonló kodekeket.</string>
+    <string name="debrid_picker_excluded_encodes_title">Kizárt kodekek</string>
+    <string name="debrid_picker_excluded_encodes_subtitle">Elrejti a kiválasztott kodekeket.</string>
     <string name="debrid_picker_preferred_languages_title">Preferált nyelvek</string>
     <string name="debrid_picker_preferred_languages_subtitle">Előre sorolja a preferált hangnyelveket.</string>
     <string name="debrid_picker_required_languages_title">Kötelező nyelvek</string>
@@ -3454,7 +3454,7 @@
     <string name="playback_buffer_target_danger_warning">Vigyázat: a figyelmeztetési határ felett van (%1$d MB). Nagy az összeomlás kockázata.</string>
     <string name="playback_buffer_allow_large">Nagyobb célpuffer engedélyezése</string>
     <string name="playback_buffer_allow_large_sub">Eltávolítja az eszköz memóriakorlátját a Célpufferméret csúszkáról, akár 2 GB-os értékeket is lehetővé téve. A 2 GB-nál kevesebb RAM-mal rendelkező eszközökön összeomolhat.</string>
-    <string name="playback_cache_header">Lemezes gyorsítótár</string>
+    <string name="playback_cache_header">Lemezgyorsítótár</string>
     <string name="playback_cache_vod">VOD-lemezgyorsítótár</string>
     <string name="playback_cache_vod_sub">A letöltött bájtok lemezre mentése a jelenlegi streamhez. Kiterjeszti az azonnali visszatekerést a memóriában lévő visszapufferen túl, és túléli a rövid hálózati kimaradásokat. Csak progresszív streamekre vonatkozik (HLS/DASH-re nem).</string>
     <string name="playback_cache_auto_size">Automatikus méret</string>
@@ -3580,13 +3580,13 @@
     <string name="shuffle_save_failed">Nem sikerült frissíteni a véletlen lejátszást. Próbáld újra.</string>
     <string name="shuffle_change_selection">Epizódok kiválasztása</string>
     <string name="shuffle_badge">Epizódok véletlen lejátszása bekapcsolva</string>
-    <string name="autosync_setting_title">Feliratok automatikus időzítése</string>
+    <string name="autosync_setting_title">Feliratok automatikus szinkronizálása</string>
     <string name="autosync_setting_description">A kiegészítőből kiválasztott feliratot a videó beágyazott feliratához időzíti.</string>
-    <string name="autosync_tolerance_title">Automatikus időzítés tűréshatára</string>
+    <string name="autosync_tolerance_title">Automatikus szinkronizálás tűréshatára</string>
     <string name="autosync_tolerance_description">Az eredeti időzítés megmarad, ha a szükséges korrekció nem nagyobb ennél.</string>
     <string name="autosync_tolerance_off">Ki</string>
     <string name="autosync_tolerance_value">%1$d ms</string>
-    <string name="autosync_thorough_title">Alaposabb feliratszinkronizálás</string>
+    <string name="autosync_thorough_title">Alaposabb automatikus szinkronizálás</string>
     <string name="autosync_thorough_description">A pontosabb egyezésért további feliratokat és beágyazott sávokat is összehasonlít. Kikapcsolva hamarabb alkalmazza az első megbízható egyezést. Csak biztos egyezés esetén módosítja az időzítést.</string>
     <string name="autosync_label_synced">Automatikusan szinkronizálva</string>
     <string name="autosync_status_title">Automatikus szinkronizálás állapota</string>

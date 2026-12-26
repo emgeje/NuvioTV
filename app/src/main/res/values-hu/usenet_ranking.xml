@@ -7,7 +7,7 @@
     <string name="usenet_ranking_best">Legjobb minőség</string>
     <string name="usenet_ranking_best_desc">A remuxok, a jó minőségű kódolások és a megbízható kiadói csoportok előre sorolása. Az 1080p-s remuxok a 4K WEB-DL elé kerülnek. Nincs előnyben részesített méretkorlát.</string>
     <string name="usenet_ranking_smaller">Kisebb fájlok</string>
-    <string name="usenet_ranking_smaller_desc">Az 1080p-s WEB-kiadások és a hatékony kódekek előnyben részesítése, 12 GB alatti filmekkel és 2 GB alatti epizódokkal. A nagyobb alternatívák lejjebb maradnak.</string>
+    <string name="usenet_ranking_smaller_desc">Az 1080p-s WEB-kiadások és a hatékony kodekek előnyben részesítése, 12 GB alatti filmekkel és 2 GB alatti epizódokkal. A nagyobb alternatívák lejjebb maradnak.</string>
     <string name="usenet_ranking_hd_sdr">1080p / SDR</string>
     <string name="usenet_ranking_hd_sdr_desc">A HDR- és Dolby Vision-jelölés nélküli 1080p-s és 720p-s kiadások előnyben részesítése, az AVC-videó és az AAC- vagy Dolby Digital Plus-hang előre sorolásával. A többi formátum alternatívaként megmarad. A kiadások jelölései nem garantálják a lejátszhatóságot.</string>
     <string name="usenet_ranking_language">Preferált nyelv</string>
@@ -16,7 +16,7 @@
     <string name="usenet_ranking_multi_audio">Több hangsávnyelv</string>
     <string name="usenet_ranking_dual_audio">Kettős hang</string>
     <string name="usenet_ranking_custom">Egyéni profil</string>
-    <string name="usenet_ranking_custom_desc">A saját minőségi szintjeid, prioritásaid és feltételes pontozási szabályaid. A telefonodról szerkesztheted és előnézheted őket.</string>
+    <string name="usenet_ranking_custom_desc">A saját minőségi szintjeid, prioritásaid és feltételes pontozási szabályaid. A telefonodról szerkesztheted őket, és megnézheted az előnézetüket.</string>
     <string name="usenet_ranking_phone">Rendezés szerkesztése telefonról</string>
     <string name="usenet_ranking_phone_desc">Válassz egy előbeállítást, vagy szabd testre a minőségi szinteket, a nyelveket és a kiadócsoport-szabályokat. Mentés előtt megnézheted a sorrendet.</string>
     <string name="usenet_ranking_invalid">A rendezési profil érvénytelen. Ellenőrizd a mezőket, és próbáld újra.</string>
@@ -30,7 +30,7 @@
     <string name="usenet_ranking_episode_size">Preferált epizódméret (GB)</string>
     <string name="usenet_ranking_size_hint">Ez preferencia, nem szűrő. A nagyobb kiadások lejjebb maradnak. A 0 azt jelenti, hogy nincs preferencia. Az évadcsomagoknál az epizódonkénti méretet használja, ha ismert; az ismeretlen méretű kiadások is megfelelnek.</string>
     <string name="usenet_ranking_bucket">Legjobb találatok kategóriánként</string>
-    <string name="usenet_ranking_bucket_hint">Felbontás/minőség kategóriánként ennyi találat marad a lista elején. A további kiadások utánuk következnek, és elérhetők maradnak. A 0 megtartja a szigorú rendezési sorrendet.</string>
+    <string name="usenet_ranking_bucket_hint">Felbontás- és minőségkategóriánként ennyi találat marad a lista elején. A további kiadások utánuk következnek, és elérhetők maradnak. A 0 megtartja a szigorú rendezési sorrendet.</string>
     <string name="usenet_ranking_priorities">Rendezési prioritások</string>
     <string name="usenet_ranking_priorities_hint">Fentről lefelé érvényesülnek. Ha a Szabálypontszámot a Minőségi szint fölé helyezed, az erős pontozási szabályok felülírhatják a minőségi szintet. Az ismerten sikertelen kiadások mindig a megfelelő kiadások alatt maradnak.</string>
     <string name="usenet_ranking_tiers">Minőségi szintek</string>
@@ -67,7 +67,7 @@
     <string name="usenet_ranking_require">Egyezők megkövetelése</string>
     <string name="usenet_ranking_minimum">Minimálisan megmaradó találatok</string>
     <string name="usenet_ranking_minimum_hint">A 0 szigorúan alkalmazza a szűrőt. Magasabb értéknél megtartja a meglévő jelölteket, ha a szűrés után kevesebb megfelelő találat maradna. Az ismerten sikertelen kiadások nem számítanak alternatívának.</string>
-    <string name="usenet_ranking_values_hint">Az Egyike / Nem egyike feltételnél vesszővel elválasztott értékeket használj. Minőség: REMUX, BLURAY, WEB_DL, WEBRIP, HDTV, DVD, CAM, UNKNOWN. Kódek: HEVC, AVC, AV1, UNKNOWN. Videócímke: HDR, DV, HDR_DV, DV_ONLY, HDR10_PLUS, SDR, NO_HDR_LABEL. A NO_HDR_LABEL azt jelenti, hogy nem található HDR- vagy Dolby Vision-jelölés. A regex kis- és nagybetűket nem megkülönböztető reguláris kifejezéseket támogat, lookaround és visszahivatkozás nélkül.</string>
+    <string name="usenet_ranking_values_hint">Az Egyike / Nem egyike feltételnél vesszővel elválasztott értékeket használj. Minőség: REMUX, BLURAY, WEB_DL, WEBRIP, HDTV, DVD, CAM, UNKNOWN. Kodek: HEVC, AVC, AV1, UNKNOWN. Videócímke: HDR, DV, HDR_DV, DV_ONLY, HDR10_PLUS, SDR, NO_HDR_LABEL. A NO_HDR_LABEL azt jelenti, hogy nem található HDR- vagy Dolby Vision-jelölés. A regex kis- és nagybetűket nem megkülönböztető reguláris kifejezéseket támogat, lookaround és visszahivatkozás nélkül.</string>
     <string name="usenet_ranking_tier_name">Szint neve</string>
     <string name="usenet_ranking_resolutions">Felbontások</string>
     <string name="usenet_ranking_qualities">Minőségek</string>
@@ -86,7 +86,7 @@
     <string name="usenet_ranking_key_size_preference">Preferált méreten belül</string>
     <string name="usenet_ranking_field_title">Kiadásnév</string>
     <string name="usenet_ranking_field_group">Kiadói csoport</string>
-    <string name="usenet_ranking_field_codec">Videókódek</string>
+    <string name="usenet_ranking_field_codec">Videókodek</string>
     <string name="usenet_ranking_field_visual">Videócímke</string>
     <string name="usenet_ranking_field_audio">Hangcímke</string>
     <string name="usenet_ranking_field_language">Nyelv</string>
